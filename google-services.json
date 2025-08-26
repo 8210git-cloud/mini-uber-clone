@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004341510233",
+    "project_id": "miniuberclone-ee17f",
+    "storage_bucket": "miniuberclone-ee17f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004341510233:android:d6b1ac48945a2720e93148",
+        "android_client_info": {
+          "package_name": "com.khushi.miniclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsx3k8aQjJm3KnUvHQ31-30xQjWp-XVEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
